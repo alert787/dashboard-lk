@@ -1,0 +1,43 @@
+.holder {
+	display: inline-block;
+	cursor: pointer;
+	padding-left: 0px;
+}
+
+.holder a {
+	color: black;
+	float: left;
+	padding: 8px 16px;
+	text-decoration: none;
+}
+
+.holder a.jp-previous { margin-right: 10px; }
+.holder a.jp-next { margin-left: 10px; }
+
+.holder a.jp-current, a.jp-current:hover { 
+	background-color: #5f61e6;
+	color: white;
+	font-weight: bold;
+}
+
+.holder a.jp-disabled, a.jp-disabled:hover {
+	color: #bbb;
+}
+
+.holder a {
+	border-radius: 5px;
+}
+  
+.holder a.active {
+	border-radius: 5px;
+}
+.holder a:hover:not(.active) {background-color: #ddd;}
+
+.holder a.jp-current, a.jp-current:hover,
+.holder a.jp-disabled, a.jp-disabled:hover{
+	cursor: default; 
+}
+
+.holder span { margin: 0 5px; }
+  
+
